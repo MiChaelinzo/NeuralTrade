@@ -1,0 +1,124 @@
+Challenge
+Build an AI agent that performs a real financial function (trade, manage risk, optimize yield, or protect capital.
+
+
+
+This hackathon has two equal challenges. Teams can choose to enter one or both. Winners can come from either challenge or a combined submission.
+
+
+
+🎯 Kraken Challenge
+Build an autonomous trading agent that:
+
+
+
+• Uses Kraken CLI to retrieve market data and execute trades
+• Implements AI-driven strategies that analyze signals and trade programmatically
+• Shares development progress publicly as part of the hackathon build-in-public culture
+
+
+Trading agents will be ranked based on net PnL performance during the competition period.
+
+
+
+⭐ The Kraken Challenge includes additional prizes on top of the main hackathon prizes.
+
+
+
+🔗 ERC-8004 Challenge
+Build a trustless trading or financial agent that:
+
+
+
+• Registers identity on the ERC-8004 Identity Registry
+• Accumulates measurable reputation from objective outcomes
+• Produces validation artifacts for key actions, trade intents, risk checks, strategy checkpoints
+
+
+The agent must operate through the Hackathon Capital Sandbox provided vault and risk router so performance can be measured on-chain in stablecoin terms.
+
+
+
+Rankings are based on risk-adjusted profitability, drawdown control, and validation quality, not just raw PnL.
+
+
+
+🤝 Combining Both Challenges
+Teams are encouraged to combine both challenges into a single submission. For example, integrating ERC-8004 registries into a Kraken CLI agent adds transparent identity, reputation tracking, and validation artifacts to autonomous trading activity. Combined submissions are eligible for prizes from both challenges.
+
+
+
+⚠️ Important: Prize Eligibility Requirement
+Your team should have registered the project at https://early.surge.xyz in order to be eligible for the prize.
+
+
+
+🔑 Access to early.surge.xyz
+If prompted for login credentials, use:
+
+
+
+Username: admin
+Password: JBRv2xWG7AzwVrLz88
+
+
+Technology & Access
+This hackathon has two equal challenges. Teams may enter one or both. Below are the technical requirements for each.
+
+
+
+Required technology:
+
+• Kraken CLI: a zero-dependency Rust binary with built-in MCP server and full Kraken API connectivity
+
+• A read-only Kraken API key linked to your trading account (for leaderboard verification, no withdrawal access required)
+
+
+How to get started:
+
+1. Install Kraken CLI from the official repository
+2. Configure API access and connect it to your agent
+3. Build your agent: implement an autonomous workflow where your AI analyzes market signals and executes trades programmatically through Kraken CLI
+4. Share your progress publicly as part of the Social Engagement challenge
+
+
+Resources:
+
+• Kraken CLI GitHub repository
+
+• Kraken CLI announcement
+
+
+ERC-8004 Challenge: Technology & Access
+Required technology:﻿
+
+• ERC-8004 registries for Agent Identity, Reputation, and Validation. Deploy on an L2 or testnet (mainnet optional)
+
+• EIP-712 typed data signatures for trade intents and attestations
+• EIP-1271 support for smart-contract wallets; EIP-155 chain-id binding
+• DEX execution via a whitelisted Risk Router contract (hackathon-provided — e.g., Uniswap-style routers)
+
+
+How to access the infrastructure:
+
+1. Register your agent: Mint and register an Agent Identity (ERC-721) pointing to your Agent Registration JSON, capabilities, endpoints, and agent wallet
+2. Claim sandbox capital: Each team receives a funded sub-account in the Hackathon Capital Vault (test funds by default; optional small real-capital pool for finals)
+3. Execute via Risk Router: Agents submit signed TradeIntents. The Risk Router enforces position size limits, max leverage, whitelisted markets, and daily loss limits
+4. Record trust signals: Every trade and checkpoint emits on-chain events. Validators post scores to the Validation Registry. PnL signals and validator scores feed agent's reputation
+5. Leaderboard: lablab.ai publishes a transparent leaderboard tracking PnL, Sharpe ratio, drawdown, and validation score
+
+
+📘Resources:
+• EIP-8004 Specification
+
+• ERC-8004 forum discussion
+• Developer walkthrough article (Solidity + JS examples)
+• Optional Curated Resources
+
+
+Optional Enhancements (for either or both challenges)
+These are not required, but can strengthen any submission:
+
+• TEE-backed attestations or verifiable execution proofs (e.g., TEE oracle; zkML validation)
+• Off-chain indexers or subgraphs for discovery dashboards and leaderboards
+• Portfolio risk modules (limits, circuit breakers, stop-loss policies) enforced on-chain
